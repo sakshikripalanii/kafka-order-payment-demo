@@ -1,3 +1,5 @@
+![CI](https://github.com/sakshikripalanii/kafka-order-payment-demo/actions/workflows/ci.yml/badge.svg)
+
 # Kafka Order + Payment Demo (Spring Boot)
 
 Two small Spring Boot services that talk to each other through Kafka.
